@@ -10,13 +10,15 @@ const Dashboard = () => {
 
   return (
     <>
-      {/* Header */}
-      <div className="mb-4">
-        <h2 className="fw-bold">Campus Placement Dashboard</h2>
-        <p className="text-muted">
-          Monitor your placement journey at a glance
-        </p>
+      <div className="mb-4 d-flex justify-content-between align-items-center">
+        <div>
+          <h2 className="fw-bold mb-1">Campus Placement Dashboard</h2>
+          <p className="text-muted mb-0">
+            Overview of placement applications and progress
+          </p>
+        </div>
       </div>
+
 
       {/* KPI Cards */}
       <div className="row">
@@ -37,7 +39,7 @@ const Dashboard = () => {
         />
       </div>
 
-      {/* Status Breakdown */}
+     
       <div className="card shadow-sm mb-4">
         <div className="card-body">
           <h5 className="mb-3">Application Status</h5>
@@ -74,15 +76,20 @@ const Dashboard = () => {
           <table className="table table-hover align-middle">
             <thead className="table-light">
               <tr>
+                <th>Student</th>
+                <th>Roll No</th>
                 <th>Company</th>
                 <th>Role</th>
                 <th>Status</th>
               </tr>
             </thead>
+
             <tbody>
-              {companies.slice(-5).reverse().map(c => (
+              {companies.slice(-5).reverse().map((c) => (
                 <tr key={c.id}>
-                  <td className="fw-semibold">{c.name}</td>
+                  <td className="fw-semibold">{c.studentName}</td>
+                  <td>{c.rollNo}</td>
+                  <td>{c.name}</td>
                   <td>{c.role}</td>
                   <td>
                     <span
@@ -93,6 +100,8 @@ const Dashboard = () => {
                           ? "bg-danger"
                           : c.status === "Interview"
                           ? "bg-warning"
+                          : c.status === "Online Test"
+                          ? "bg-info"
                           : "bg-secondary"
                       }`}
                     >
@@ -104,8 +113,8 @@ const Dashboard = () => {
 
               {companies.length === 0 && (
                 <tr>
-                  <td colSpan="3" className="text-center text-muted">
-                    No applications added yet
+                  <td colSpan="5" className="text-center text-muted">
+                    No applications yet
                   </td>
                 </tr>
               )}
@@ -113,6 +122,7 @@ const Dashboard = () => {
           </table>
         </div>
       </div>
+
     </>
   );
 };

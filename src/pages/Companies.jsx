@@ -6,10 +6,11 @@ const Companies = () => {
     <>
       {/* Header */}
       <div className="mb-4">
-        <h2 className="fw-bold">Company Applications</h2>
-        <p className="text-muted">
-          Manage and track all your placement applications
-        </p>
+        <h2 className="fw-bold section-title">Company Applications</h2>
+          <p className="text-muted mb-4">
+            Manage and track student placement applications
+          </p>
+
       </div>
 
      

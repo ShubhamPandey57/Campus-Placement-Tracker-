@@ -39,7 +39,8 @@ const CompanyForm = () => {
   return (
     <div className="card border-0 shadow-sm mb-4">
       <div className="card-body">
-        <h5 className="mb-3 text-primary">➕ Add New Company</h5>
+        <h5 className="mb-3 text-primary">➕ Add New Application</h5>
+
 
         <form onSubmit={handleSubmit} className="row g-3">
           <div className="col-md-3">

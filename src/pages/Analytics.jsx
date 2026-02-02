@@ -9,10 +9,11 @@ const Analytics = () => {
     <>
       {/* Header */}
       <div className="mb-4">
-        <h2 className="fw-bold">Placement Analytics</h2>
-        <p className="text-muted">
-          Visual insights into your placement performance
-        </p>
+        <h2 className="fw-bold section-title">Placement Analytics</h2>
+          <p className="text-muted mb-4">
+            Visual insights into placement performance
+          </p>
+
       </div>
 
       {/* Insight Cards */}

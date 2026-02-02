@@ -2,12 +2,13 @@ import { Link } from "react-router-dom";
 
 const Navbar = () => {
   return (
-    <nav className="navbar navbar-dark bg-dark shadow">
+   <nav className="navbar navbar-dark bg-dark shadow-sm px-4">
       <div className="container-fluid px-5">
         {/* Brand */}
-        <Link className="navbar-brand fw-bold fs-4" to="/">
-          Campus Placement Tracker
+        <Link className="navbar-brand fw-bold" to="/">
+          Placement Tracker
         </Link>
+
 
         {/* Desktop Navigation */}
         <div className="d-flex gap-4">

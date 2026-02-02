@@ -1,10 +1,43 @@
+/* Global background */
 body {
   background-color: #f4f6f8;
 }
 
-/* Laptop-focused container */
+/* App container */
 .app-container {
   max-width: 1200px;
   margin: auto;
   padding: 30px;
+}
+
+/* Card polish */
+.card {
+  border-radius: 10px;
+}
+
+/* Table polish */
+.table th {
+  font-size: 14px;
+  color: #555;
+}
+
+.table td {
+  vertical-align: middle;
+}
+
+/* Badge spacing */
+.badge {
+  font-size: 12px;
+  padding: 6px 10px;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 6px;
+}
+
+/* Section headers */
+.section-title {
+  font-weight: 600;
+  margin-bottom: 15px;
 }
