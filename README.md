@@ -1,16 +1,54 @@
-# React + Vite
+# 🎓 Campus Placement Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A **React.js web application** designed to help students and placement coordinators efficiently manage and track campus placement applications.  
+The project provides a **centralized dashboard**, **company management**, and **analytics** with a clean, professional Bootstrap-based UI.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- 📊 **Dashboard Overview**
+  - Total applications
+  - Interview and offer count
+  - Recent placement activity
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🏢 **Company Management**
+  - Add student placement applications
+  - Track student name and roll number
+  - Update application status (Applied, Online Test, Interview, Offer, Rejected)
+  - Edit application details using a modal
+  - Delete applications
 
-## Expanding the ESLint configuration
+- 🔍 **Search & Filter**
+  - Search by student name, roll number, or company
+  - Filter applications by status
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 📄 **Pagination**
+  - Clean and scalable table pagination for large datasets
+
+- 📤 **Export to CSV**
+  - Download placement data for Excel or Google Sheets
+
+- 📈 **Analytics Dashboard**
+  - Visual insights using charts
+  - Status-wise placement analysis
+
+- 💾 **Persistent Storage**
+  - Data saved using browser LocalStorage
+
+---
+
+## 🛠 Tech Stack
+
+- **React.js** (Functional Components & Hooks)
+- **Vite** (Fast build tool)
+- **React Router**
+- **Context API**
+- **Bootstrap 5**
+- **Recharts**
+- **LocalStorage**
+
+---
+
+## 📁 Project Structure
+
